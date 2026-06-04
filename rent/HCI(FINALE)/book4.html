@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking Confirmation - Rent Ease</title>
+  <link rel="stylesheet" href="style4.css" />
+</head>
+<body>
+
+
+  <audio id="backgroundMusic">
+  <source src="audio/5.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<script>
+  window.onload = function() {
+    const audio = document.getElementById('backgroundMusic');
+    
+    // Remove loop and autoplay, play manually
+    audio.play().catch((error) => {
+      console.log('Autoplay failed:', error);
+    });
+  };
+</script>  
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">
+    <a href="home.html">
+      <img src="assest/Untitled_design-removebg-preview.png" alt="Rent Ease Logo" />
+    </a>
+  </div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="home.html">HOME</a></li>
+      <li><a href="book.html">BOOK A CAR</a></li>
+      <li><a href="#">ABOUT US</a></li>
+      <li><a href="#">REQUIREMENTS</a></li>
+      <li><a href="#">CONTACT US</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Booking Confirmation Section -->
+<section class="booking-confirmation">
+  <h2 class="section-title">Booking Confirmation</h2>
+
+  <div class="receipt">
+    <!-- Split layout: image left, details right -->
+    <div class="content-row">
+      <!-- Left: Car Image & Name -->
+      <div class="image-column">
+        <img id="vehicle-image" src="" alt="Selected Vehicle" class="car-confirm-img" />
+        <p class="car-title" id="vehicle-name">Car Name</p>
+      </div>
+
+      <!-- Right: Booking Info -->
+      <div class="details-column">
+        <div class="booking-details">
+          <h4>Price:</h4>
+          <p id="vehicle-price">₱3500.00</p>
+        </div>
+
+        <div class="user-details">
+          <h4>Your Details:</h4>
+          <p><strong>Name:</strong> <span id="user-name">John Doe</span></p>
+          <p><strong>Address:</strong> <span id="user-address">123 Street</span></p>
+          <p><strong>Contact Number:</strong> <span id="user-contact">09123456789</span></p>
+          <p><strong>Meetup Place:</strong> <span id="meetup-place">Shell Gas Area</span></p>
+        </div>
+
+        <div class="services-selected">
+          <h4>Services Selected:</h4>
+          <ul id="services-list">
+            <li></li>
+          </ul>
+        </div>
+
+        <div class="booking-status">
+          <p>Your booking is confirmed! You will receive a confirmation email shortly.</p>
+        </div>
+
+        <div class="qr-code-section">
+          <p><strong>Please Screenshot this receipt to Proof of Booking</strong></p>
+          <div id="qrcode"></div>
+        </div>
+
+        <!-- Bottom Row: Total Price + Button -->
+        <div class="bottom-row">
+          <div class="total-price">
+            <h4>Total Price:</h4>
+            <h1><p id="total-price">₱4349.00</p></h1>
+          </div>
+
+          <a href="book.html" class="back-btn">back to Booking</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+    <a href="home.html">
+      <div class="footer-logo">
+        <img src="assest/Untitled_design-removebg-preview.png" alt="Rent Ease Logo" />
+      </div>
+    </a>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="#">Book a Car</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Requirements</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>Email: rentease@gmail.com</p>
+      <p>Phone: +63 912 345 6789</p>
+      <p>Location: Davao City, Philippines</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 RENT EASE. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- JavaScript to Display Booking Information -->
+<script>
+  // Fetch from localStorage
+  const userName = localStorage.getItem("fullName");
+  const userAddress = localStorage.getItem("address");
+  const userContact = localStorage.getItem("contact");
+  const meetupPlace = localStorage.getItem("meetup");
+
+  const vehicleName = localStorage.getItem("selectedVehicle");
+  const vehiclePrice = parseFloat(localStorage.getItem("vehiclePrice")?.replace("₱", "").replace(",", "") || 0);
+  const vehicleImage = localStorage.getItem("vehicleImage");
+
+  const selectedServices = JSON.parse(localStorage.getItem("selectedServices") || "[]");
+
+  let totalServicePrice = 0;
+  selectedServices.forEach(service => {
+    totalServicePrice += service.price;
+  });
+
+  const totalPrice = vehiclePrice + totalServicePrice;
+
+  // Display data
+  document.getElementById("vehicle-name").textContent = vehicleName || "N/A";
+  document.getElementById("vehicle-price").textContent = "₱" + vehiclePrice.toFixed(2);
+  document.getElementById("user-name").textContent = userName || "John Doe";
+  document.getElementById("user-address").textContent = userAddress || "123 Sample St.";
+  document.getElementById("user-contact").textContent = userContact || "09123456789";
+  document.getElementById("meetup-place").textContent = meetupPlace || "Downtown Davao";
+
+  const servicesList = document.getElementById("services-list");
+  selectedServices.forEach(service => {
+    const li = document.createElement("li");
+    li.textContent = `${service.label} - ₱${service.price.toFixed(2)}`;
+    servicesList.appendChild(li);
+  });
+
+  document.getElementById("total-price").textContent = "₱" + totalPrice.toFixed(2);
+
+  // Show vehicle image if available
+  if (vehicleImage) {
+    document.getElementById("vehicle-image").src = vehicleImage;
+  } else {
+    document.getElementById("vehicle-image").style.display = "none";
+  }
+</script>
+
+</body>
+</html>

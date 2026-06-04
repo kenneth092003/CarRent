@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RENT EASE</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+<audio id="backgroundMusic">
+  <source src="audio/ElevenLabs_Text_to_Speech_audio.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<script>
+  window.onload = function() {
+    const audio = document.getElementById('backgroundMusic');
+    
+    // Remove loop and autoplay, play manually
+    audio.play().catch((error) => {
+      console.log('Autoplay failed:', error);
+    });
+  };
+</script>
+
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">
+    <a href="home.html">
+      <img src="assest/Untitled_design-removebg-preview.png" alt="Rent Ease Logo">
+    </a>
+  </div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="home.html">HOME</a></li>
+      <li><a href="">BOOK A CAR</a></li>
+      <li><a href="aboutus.html">ABOUT US</a></li>
+      <li><a href="req.html">REQUIREMENTS</a></li>
+      <li><a href="contactus.html">CONTACT US</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!--BOOK NOW-->
+<section class="booking-section">
+  <h2>START YOUR BOOKING NOW !!</h2>
+  <form action="book1.html" method="GET" class="booking-box" id="booking-form">
+    <div class="booking-group-container">
+      <div class="booking-group">
+        <h3>DELIVERY DATE</h3>
+        <input type="date" id="delivery-date" required />
+        <input type="time" id="delivery-time" required />
+      </div>
+      <div class="booking-group">
+        <h3>RETURN DATE</h3>
+        <input type="date" id="return-date" required />
+        <input type="time" id="return-time" required />
+      </div>
+    </div>
+    <div class="button-wrapper">
+      <button type="button" class="book-btn" onclick="validateBooking()">NEXT</button>
+    </div>
+  </form>
+</section>
+  
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+    <a href="home.html">
+      <div class="footer-logo">
+        <img src="assest/Untitled_design-removebg-preview.png" alt="Rent Ease Logo">
+      </div>
+    </a>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="#">Book a Car</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="req.html">Requirements</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>Email: rentease@gmail.com</p>
+      <p>Phone: +63 912 345 6789</p>
+      <p>Location: Davao City, Philippines</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 RENT EASE. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- LOADING SCREEN -->
+<div id="loading-screen" style="display: none;">
+  <div class="loading-overlay">
+    <div class="spinner"></div>
+    <p>Loading, please wait...</p>
+  </div>
+</div>
+
+<!-- JavaScript to Validate the Booking -->
+<script>
+  function validateBooking() {
+    const deliveryDate = document.getElementById("delivery-date").value;
+    const returnDate = document.getElementById("return-date").value;
+    
+    // Get the current date
+    const currentDate = new Date();
+    const currentDateString = currentDate.toISOString().split("T")[0]; // Format as YYYY-MM-DD
+    
+    // Check if the delivery date is in the past or today
+    if (deliveryDate < currentDateString) {
+      alert("Delivery date cannot be today or in the past.");
+      return;
+    }
+    
+    // Check if the return date is before or same as the delivery date
+    if (returnDate <= deliveryDate) {
+      alert("Return date must be after the delivery date.");
+      return;
+    }
+    
+    // Proceed to the next page (if all validations pass)
+    document.getElementById("booking-form").submit();
+  }
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>

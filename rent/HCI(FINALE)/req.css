@@ -1,0 +1,282 @@
+/* Reset and base styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+  }
+
+
+  
+  body {
+    background-color: #f0f0f0;
+    color: #000;
+  }
+
+  
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 50px;
+    background-color: white;
+    border-bottom: 1px solid #ccc;
+    position: relative;
+    height: 80px;
+  }
+  
+  .logo {
+    position: absolute;
+    left: 100px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo img {
+    height: 120px;
+    width: auto; /* Maintain aspect ratio */
+  }
+  
+  
+  .nav-center {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+  }
+  
+  .nav-links li a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    font-size: 16px;
+    transition: color 0.2s;
+  }
+  
+  .nav-links li a:hover {
+    color: #007bff;
+  }
+
+
+
+/* Remove default margin and padding for section */
+.requirements-section {
+  margin: 0;
+  padding: 0;
+}
+
+/* Animated blue background */
+.animated-background {
+  background: linear-gradient(270deg, #007bff, #00c6ff, #007bff);
+  background-size: 600% 600%;
+  animation: moveBackground 20s ease infinite;
+  padding: 40px 10px; /* tighter spacing */
+  margin: 0;
+}
+
+/* Background animation */
+@keyframes moveBackground {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Header Styling */
+.requirements-header {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+.requirements-header h2 {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.requirements-header p {
+  font-size: 18px;
+  color: #e0e0e0;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Requirements Container */
+.requirements-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Each Card */
+.requirement-box {
+  flex: 1 1 300px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  padding: 25px 20px;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.requirement-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 123, 255, 0.4);
+}
+
+/* Heading */
+.requirement-box h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #007bff;
+}
+
+/* Icons Grid */
+.icon-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+/* Each Icon */
+.icon-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 120px;
+}
+
+.icon-item img {
+  width: 150px;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.icon-item p {
+  font-size: 14px;
+  color: #000;
+  text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .requirements-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .requirement-box {
+    max-width: 90%;
+  }
+
+  .icon-item img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .icon-item p {
+    font-size: 13px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  /* Footer */
+.footer {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    padding: 40px 20px 20px;
+    font-family: sans-serif;
+  }
+  
+  .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 20px;
+  }
+  
+  .footer-logo img {
+    width: 250px;
+  }
+  
+  .footer-links,
+  .footer-contact {
+    min-width: 200px;
+  }
+  
+  .footer-links h4,
+  .footer-contact h4 {
+    margin-bottom: 10px;
+    font-size: 18px;
+  }
+  
+  .footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footer-links li {
+    margin-bottom: 8px;
+  }
+  
+  .footer-links a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  
+  .footer-links a:hover {
+    color: #dcdcdc;
+  }
+  
+  .footer-contact p {
+    margin: 5px 0;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 14px;
+    border-top: 1px solid rgba(0, 0, 0, 0.2);
+    margin-top: 20px;
+  }
+  

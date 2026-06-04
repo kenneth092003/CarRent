@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RENT EASE</title>
+  <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+<audio id="backgroundMusic">
+  <source src="audio/3.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<script>
+  window.onload = function() {
+    const audio = document.getElementById('backgroundMusic');
+    
+    // Remove loop and autoplay, play manually
+    audio.play().catch((error) => {
+      console.log('Autoplay failed:', error);
+    });
+  };
+</script>  
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">
+    <a href="home.html">
+      <img src="assest/Untitled_design-removebg-preview.png" alt="Rent Ease Logo">
+    </a>
+  </div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="#">HOME</a></li>
+      <li><a href="book.html">BOOK A CAR</a></li>
+      <li><a href="#">ABOUT US</a></li>
+      <li><a href="#">REQUIREMENTS</a></li>
+      <li><a href="#">CONTACT US</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="services-section">
+  <h2>Equipment & Services</h2>
+
+  <!-- Service Items -->
+  <div class="service-item">
+    <div class="service-icon">
+      <img src="assest/car seat.png" alt="Child Seat">
+    </div>
+    <div class="service-info">
+      <h3>Child Car Seat</h3>
+      Please click "read more" for full details and for duration discount information.<br>
+      <p class="extra-content"><br>
+        Rear Facing for small toddlers and infants.<br>
+        Front Facing for toddlers and pre schoolers.<br>
+        Booster seats for school aged children. We will contact you after your booking to arrange the proper size before your rental.<br>
+        Rate decreases with duration.<br>
+        1-7 days 500 php per day<br>
+        8 - 14 days 300 php per day<br>
+        15+ days 200 php per day
+      </p>
+      <a href="#" class="toggle-link">Read More</a>
+    </div>
+    <div class="service-price">
+      <input type="checkbox" id="child-seat">
+      <label for="child-seat">₱4,000.00 One Time</label>
+    </div>
+  </div>
+
+  <div class="service-item">
+    <div class="service-icon">
+      <img src="assest/fuel icon.png" alt="Fuel Return">
+    </div>
+    <div class="service-info">
+      <h3>Fuel Return - Any tank level: Sedan</h3>
+      We deliver vehicles with a full tank of fuel and must be returned with a full tank of fuel.<br>
+      Selecting this option allows you to return the vehicle with any level of fuel in the tank.<br>
+      <p class="extra-content"><br>
+        Pre-purchase a full tank of fuel and skip the gas station upon return.<br>
+        Save time and return your rental with any level of fuel.<br>
+        When you pre-purchase a tank of fuel, you can return the vehicle without returning it with a full tank of fuel.
+      </p>
+      <a href="#" class="toggle-link">Read More</a>
+    </div>
+    <div class="service-price">
+      <input type="checkbox" id="fuel-return">
+      <label for="fuel-return">₱4,000.00 One Time</label>
+    </div>
+  </div>
+
+  <div class="service-item">
+    <div class="service-icon">
+      <img src="assest/steering.png" alt="Driver 12 Hours">
+    </div>
+    <div class="service-info">
+      <h3>Driver 12 Hours</h3>
+      <p class="extra-content">Driver for 12 Hours. Renter responsible for fuel and drivers meals and lodging.</p>
+      <a href="#" class="toggle-link">Read More</a>
+    </div>
+    <div class="service-price">
+      <input type="checkbox" id="driver12">
+      <label for="driver12">₱1,000.00 /Day</label>
+    </div>
+  </div>
+
+  <div class="service-item">
+    <div class="service-icon">
+      <img src="assest/steering.png" alt="Driver 24 Hours">
+    </div>
+    <div class="service-info">
+      <h3>Driver 24 Hours</h3>
+      <p class="extra-content">Driver for 24 Hours. Renter responsible for fuel and drivers meals and lodging.</p>
+      <a href="#" class="toggle-link">Read More</a>
+    </div>
+    <div class="service-price">
+      <input type="checkbox" id="driver24">
+      <label for="driver24">₱1,500.00 /Day</label>
+    </div>
+  </div>
+
+  <div class="service-item">
+    <div class="service-icon">
+      <img src="assest/cp holder.png" alt="Phone Holder">
+    </div>
+    <div class="service-info">
+      <h3>Phone Holder</h3>
+      <p>BAVIN PS25 Universal Car Phone Holder 360° Rotation Strong Suction & Eco-Friendly ABS Material Premium Quality Car Mount</p>
+    </div>
+    <div class="service-price">
+      <input type="checkbox" id="phone-holder">
+      <label for="phone-holder">₱849.00 One Time</label>
+    </div>
+  </div>
+
+  <div class="service-item">
+    <div class="service-icon">
+      <img src="assest/port.png" alt="Car Charger">
+    </div>
+    <div class="service-info">
+      <h3>Car Charger</h3>
+      <p>4 In 1 Car Fast Charger 120W with USB Ports, Voltmeter, Rotation, and Universal Compatibility</p>
+    </div>
+    <div class="service-price">
+      <input type="checkbox" id="car-charger">
+      <label for="car-charger">₱849.00 One Time</label>
+    </div>
+  </div>
+
+  <div class="service-item">
+    <div class="service-icon">
+      <img src="assest/typec.jfif" alt="Type C Cable">
+    </div>
+    <div class="service-info">
+      <h3>Bavin 1 meter (3 feet) Type C Phone Cable</h3>
+    </div>
+    <div class="service-price">
+      <input type="checkbox" id="typec-cable">
+      <label for="typec-cable">₱349.00 One Time</label>
+    </div>
+  </div>
+
+  <div class="service-item">
+    <div class="service-icon">
+      <img src="assest/ios.jfif" alt="iOS Cable">
+    </div>
+    <div class="service-info">
+      <h3>Bavin 1 meter (3 feet) IOS Phone Cable</h3>
+    </div>
+    <div class="service-price">
+      <input type="checkbox" id="ios-cable">
+      <label for="ios-cable">₱349.00 One Time</label>
+    </div>
+  </div>
+
+  <div class="service-item">
+    <div class="service-icon">
+      <img src="assest/X.png" alt="No Additional Services" style="opacity: 0.5;">
+    </div>
+    <div class="service-info">
+      <h3>None</h3>
+      <p>Select this if you do not want any additional equipment or services.</p>
+    </div>
+    <div class="service-price">
+      <input type="checkbox" id="no-service">
+      <label for="no-service">No additional services</label>
+    </div>
+  </div>
+
+  <!-- Next Step Button -->
+  <div class="next-step-container">
+    <button class="next-step-btn" disabled>NEXT STEP</button>
+  </div>
+</section>
+
+<!-- JavaScript -->
+<script>
+// JavaScript in book2.html
+
+document.addEventListener("DOMContentLoaded", function () {
+  const toggleLinks = document.querySelectorAll(".toggle-link");
+  const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+  const nextStepButton = document.querySelector('.next-step-btn');
+
+  // Define the fixed prices for each service
+  const servicePrices = {
+    'child-seat': 4000,
+    'fuel-return': 4000,
+    'driver12': 1000,
+    'driver24': 1500,
+    'phone-holder': 849,
+    'car-charger': 849,
+    'typec-cable': 349,
+    'ios-cable': 349,
+  };
+
+  // Hide all "read more" content initially
+  toggleLinks.forEach(link => {
+    const content = link.previousElementSibling;
+    content.style.display = "none";
+    link.addEventListener("click", function (e) {
+      e.preventDefault();
+      if (content.style.display === "none") {
+        content.style.display = "block";
+        this.textContent = "Read Less";
+      } else {
+        content.style.display = "none";
+        this.textContent = "Read More";
+      }
+    });
+  });
+
+  // Enable/disable the Next button
+  function updateButtonState() {
+    const anyChecked = Array.from(checkboxes).some(checkbox => checkbox.checked);
+    nextStepButton.disabled = !anyChecked;
+  }
+
+  // Track checkbox state
+  checkboxes.forEach(checkbox => {
+    checkbox.addEventListener('change', updateButtonState);
+  });
+
+  // Save selected services to localStorage and proceed
+  nextStepButton.addEventListener('click', function () {
+    const selectedServices = [];
+
+    checkboxes.forEach(cb => {
+      if (cb.checked) {
+        const label = cb.nextElementSibling ? cb.nextElementSibling.innerText : "Unknown Service";
+        const serviceId = cb.id;
+        const price = servicePrices[serviceId] || 0;
+
+        selectedServices.push({ id: serviceId, label, price });
+      }
+    });
+
+    if (selectedServices.length === 0) {
+      alert("Please select at least one service before continuing.");
+    } else {
+      localStorage.setItem('selectedServices', JSON.stringify(selectedServices));
+      window.location.href = 'book3.html';  // You can change this to your next step
+    }
+  });
+});
+
+</script>
+
+
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <a href="home.html">
+      <div class="footer-logo">
+        <img src="assest/Untitled_design-removebg-preview.png" alt="Rent Ease Logo">
+      </div>
+    </a>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="#">Book a Car</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Requirements</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>Email: rentease@gmail.com</p>
+      <p>Phone: +63 912 345 6789</p>
+      <p>Location: Davao City, Philippines</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 RENT EASE. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

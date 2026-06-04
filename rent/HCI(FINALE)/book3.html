@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Customer Information - RENT EASE</title>
+  <link rel="stylesheet" href="style3.css" />
+</head>
+<body>
+
+
+<audio id="backgroundMusic">
+  <source src="audio/4.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<script>
+  window.onload = function() {
+    const audio = document.getElementById('backgroundMusic');
+    
+    // Remove loop and autoplay, play manually
+    audio.play().catch((error) => {
+      console.log('Autoplay failed:', error);
+    });
+  };
+</script>  
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">
+    <a href="home.html">
+      <img src="assest/Untitled_design-removebg-preview.png" alt="Rent Ease Logo">
+    </a>
+  </div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="home.html">HOME</a></li>
+      <li><a href="book.html">BOOK A CAR</a></li>
+      <li><a href="#">ABOUT US</a></li>
+      <li><a href="#">REQUIREMENTS</a></li>
+      <li><a href="#">CONTACT US</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- FORM SECTION -->
+<section class="services-section">
+  <form id="customerForm" class="customer-form">
+    <h2>Customer Information</h2>
+
+    <div class="form-group">
+      <label for="full-name">Full Name</label>
+      <input type="text" id="full-name" name="full-name" required>
+    </div>
+
+    <div class="form-group">
+      <label for="address">Address</label>
+      <textarea id="address" name="address" required></textarea>
+    </div>
+
+    <div class="form-group">
+      <label for="contact-number">Contact Number</label>
+      <input type="tel" id="contact-number" name="contact-number" pattern="[0-9]{11}" placeholder="e.g. 09123456789" required>
+    </div>
+
+    <div class="form-group">
+  <label>Meet-up Location</label>
+  <div class="radio-group">
+    <label><input type="radio" name="meetup-location" value="Shell Gas Area" required> Shell Gas Area</label><br>
+    <label><input type="radio" name="meetup-location" value="SM Lanang" required> SM Lanang</label>
+  </div>
+</div>
+
+
+    <button type="submit" class="next-step-btn">CONFIRM BOOKING</button>
+
+    
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+    <a href="home.html">
+      <div class="footer-logo">
+        <img src="assest/Untitled_design-removebg-preview.png" alt="Rent Ease Logo">
+      </div>
+    </a>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="#">Book a Car</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Requirements</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>Email: rentease@gmail.com</p>
+      <p>Phone: +63 912 345 6789</p>
+      <p>Location: Davao City, Philippines</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 RENT EASE. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- JavaScript -->
+<script>
+  document.getElementById("customerForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    // Collect form data
+    const name = document.getElementById("full-name").value.trim();
+    const address = document.getElementById("address").value.trim();
+    const contact = document.getElementById("contact-number").value.trim();
+    const location = document.querySelector('input[name="meetup-location"]:checked')?.value;
+
+    // Validation
+    if (!name || !address || !contact || !location) {
+      alert("Please fill in all fields and select a meet-up location.");
+      return;
+    }
+
+    const phonePattern = /^[0-9]{11}$/;
+    if (!phonePattern.test(contact)) {
+      alert("Contact number must be exactly 11 digits.");
+      return;
+    }
+
+    // Store the collected information in localStorage
+    localStorage.setItem("fullName", name);
+    localStorage.setItem("address", address);
+    localStorage.setItem("contact", contact);
+    localStorage.setItem("meetup", location);
+
+    // Optionally store selected services if needed (for example, from previous steps)
+    // localStorage.setItem("selectedServices", JSON.stringify([...]));
+
+    // Redirect to the receipt page
+    window.location.href = "book4.html";
+  });
+</script>
+
+
+</body>
+</html>

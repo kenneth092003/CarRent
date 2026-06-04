@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RENT EASE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Audio Player with Auto-play and Loop -->
+<audio id="backgroundMusic" autoplay loop>
+  <source src="audio/montage.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<script>
+  window.onload = function() {
+    var audio = document.getElementById('backgroundMusic');
+    audio.play(); // Ensure it plays as soon as the page loads
+  };
+</script>
+
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">
+      <a href="home.html">
+        <img src="assest/Untitled_design-removebg-preview.png" alt="Rent Ease Logo">
+      </a>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="">HOME</a></li>
+        <li><a href="book.html">BOOK A CAR</a></li>
+        <li><a href="aboutus.html">ABOUT US</a></li>
+        <li><a href="req.html">REQUIREMENTS</a></li>
+        <li><a href="contactus.html">CONTACT US</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!--BOOK NOW-->
+<section class="booking-section">
+  <h2>START YOUR BOOKING NOW !!</h2>
+  <div class="booking-box">
+    <div class="booking-group-container">
+      <div class="booking-group">
+        <h3>DELIVERY DATE</h3>
+        <input type="date" id="delivery-date" required>
+        <input type="time" id="delivery-time" required>
+      </div>
+
+      <!-- Divider will be added via CSS -->
+
+      <div class="booking-group">
+        <h3>RETURN DATE</h3>
+        <input type="date" id="return-date" required>
+        <input type="time" id="return-time" required>
+      </div>
+    </div>
+    <div class="button-wrapper">
+      <button class="book-btn" onclick="validateBooking()">NEXT</button>
+    </div>
+  </div>
+</section>
+
+<!-- CARS FEATURES -->
+<section class="featured-section">
+  <h2>FEATURED CARS</h2>
+  <div class="car-cards-container">
+    <!-- Car Card 1 -->
+    <div class="car-card">
+      <img src="assest/wigo.jpg" alt="Toyota Wigo">
+      <h3>Toyota Wigo</h3>
+      <p>₱1,800 / day</p>
+      <button class="toggle-calendar-btn">AVAILABLE DATES</button>
+      <div class="calendar hidden">
+        <h4 class="calendar-month">APRIL</h4>
+        <button class="prev-month">Previous</button>
+        <button class="next-month">Next</button>
+        <table>
+          <thead>
+            <tr>
+              <th>Su</th><th>Mo</th><th>Tu</th><th>We</th><th>Th</th><th>Fr</th><th>Sa</th>
+            </tr>
+          </thead>
+          <tbody class="calendar-body">
+            <!-- Calendar days will be populated here -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Car Card 2 -->
+    <div class="car-card">
+      <img src="assest/jimny.jpg" alt="Toyota Avanza">
+      <h3>Suzuki Jimny</h3>
+      <p>₱2,100 / day</p>
+      <button class="toggle-calendar-btn">AVAILABLE DATES</button>
+      <div class="calendar hidden">
+        <h4 class="calendar-month">APRIL</h4>
+        <button class="prev-month">Previous</button>
+        <button class="next-month">Next</button>
+        <table>
+          <thead>
+            <tr>
+              <th>Su</th><th>Mo</th><th>Tu</th><th>We</th><th>Th</th><th>Fr</th><th>Sa</th>
+            </tr>
+          </thead>
+          <tbody class="calendar-body">
+            <!-- Calendar days will be populated here -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Car Card 3 -->
+    <div class="car-card">
+      <img src="assest/Nissan Almera.jpg" alt="Toyota Fortuner">
+      <h3>Nissan Almera</h3>
+      <p>₱2,500 / day</p>
+      <button class="toggle-calendar-btn">AVAILABLE DATES</button>
+      <div class="calendar hidden">
+        <h4 class="calendar-month">APRIL</h4>
+        <button class="prev-month">Previous</button>
+        <button class="next-month">Next</button>
+        <table>
+          <thead>
+            <tr>
+              <th>Su</th><th>Mo</th><th>Tu</th><th>We</th><th>Th</th><th>Fr</th><th>Sa</th>
+            </tr>
+          </thead>
+          <tbody class="calendar-body">
+            <!-- Calendar days will be populated here -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Car Card 4 -->
+    <div class="car-card">
+      <img src="assest/mirage.jpg" alt="Honda Civic">
+      <h3>Mitsubishi Mirage</h3>
+      <p>₱1,800 / day</p>
+      <button class="toggle-calendar-btn">AVAILABLE DATES</button>
+      <div class="calendar hidden">
+        <h4 class="calendar-month">APRIL</h4>
+        <button class="prev-month">Previous</button>
+        <button class="next-month">Next</button>
+        <table>
+          <thead>
+            <tr>
+              <th>Su</th><th>Mo</th><th>Tu</th><th>We</th><th>Th</th><th>Fr</th><th>Sa</th>
+            </tr>
+          </thead>
+          <tbody class="calendar-body">
+            <!-- Calendar days will be populated here -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Car Card 5 -->
+    <div class="car-card">
+      <img src="assest/Hyundai Accent.jpg" alt="Honda CR-V">
+      <h3>Hyundai Accent</h3>
+      <p>₱1,900 / day</p>
+      <button class="toggle-calendar-btn">AVAILABLE DATES</button>
+      <div class="calendar hidden">
+        <h4 class="calendar-month">APRIL</h4>
+        <button class="prev-month">Previous</button>
+        <button class="next-month">Next</button>
+        <table>
+          <thead>
+            <tr>
+              <th>Su</th><th>Mo</th><th>Tu</th><th>We</th><th>Th</th><th>Fr</th><th>Sa</th>
+            </tr>
+          </thead>
+          <tbody class="calendar-body">
+            <!-- Calendar days will be populated here -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Car Card 6 -->
+    <div class="car-card">
+      <img src="assest/Untitled design.jpg" alt="Toyota Avanza">
+      <h3>Toyota Vios</h3>
+      <p>₱2,000 / day</p>
+      <button class="toggle-calendar-btn">AVAILABLE DATES</button>
+      <div class="calendar hidden">
+        <h4 class="calendar-month">APRIL</h4>
+        <button class="prev-month">Previous</button>
+        <button class="next-month">Next</button>
+        <table>
+          <thead>
+            <tr>
+              <th>Su</th><th>Mo</th><th>Tu</th><th>We</th><th>Th</th><th>Fr</th><th>Sa</th>
+            </tr>
+          </thead>
+          <tbody class="calendar-body">
+            <!-- Calendar days will be populated here -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Car Card 7 -->
+    <div class="car-card">
+      <img src="assest/ecosport.jpg" alt="Toyota Avanza">
+      <h3>Ford Ecosport</h3>
+      <p>₱2,100 / day</p>
+      <button class="toggle-calendar-btn">AVAILABLE DATES</button>
+      <div class="calendar hidden">
+        <h4 class="calendar-month">APRIL</h4>
+        <button class="prev-month">Previous</button>
+        <button class="next-month">Next</button>
+        <table>
+          <thead>
+            <tr>
+              <th>Su</th><th>Mo</th><th>Tu</th><th>We</th><th>Th</th><th>Fr</th><th>Sa</th>
+            </tr>
+          </thead>
+          <tbody class="calendar-body">
+            <!-- Calendar days will be populated here -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Car Card 8 -->
+    <div class="car-card">
+      <img src="assest/everest.jpg" alt="Toyota Avanza">
+      <h3>Ford Everest</h3>
+      <p>₱3,500 / day</p>
+      <button class="toggle-calendar-btn">AVAILABLE DATES</button>
+      <div class="calendar hidden">
+        <h4 class="calendar-month">APRIL</h4>
+        <button class="prev-month">Previous</button>
+        <button class="next-month">Next</button>
+        <table>
+          <thead>
+            <tr>
+              <th>Su</th><th>Mo</th><th>Tu</th><th>We</th><th>Th</th><th>Fr</th><th>Sa</th>
+            </tr>
+          </thead>
+          <tbody class="calendar-body">
+            <!-- Calendar days will be populated here -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Car Card 9 -->
+    <div class="car-card">
+      <img src="assest/ford.jpg" alt="Toyota Avanza">
+      <h3>Ford Raptop</h3>
+      <p>₱2,100 / day</p>
+      <button class="toggle-calendar-btn">AVAILABLE DATES</button>
+      <div class="calendar hidden">
+        <h4 class="calendar-month">APRIL</h4>
+        <button class="prev-month">Previous</button>
+        <button class="next-month">Next</button>
+        <table>
+          <thead>
+            <tr>
+              <th>Su</th><th>Mo</th><th>Tu</th><th>We</th><th>Th</th><th>Fr</th><th>Sa</th>
+            </tr>
+          </thead>
+          <tbody class="calendar-body">
+            <!-- Calendar days will be populated here -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Car Card 10 -->
+    <div class="car-card">
+      <img src="assest/city.jpg" alt="Toyota Avanza">
+      <h3>Honda City</h3>
+      <p>₱1,500 / day</p>
+      <button class="toggle-calendar-btn">AVAILABLE DATES</button>
+      <div class="calendar hidden">
+        <h4 class="calendar-month">APRIL</h4>
+        <button class="prev-month">Previous</button>
+        <button class="next-month">Next</button>
+        <table>
+          <thead>
+            <tr>
+              <th>Su</th><th>Mo</th><th>Tu</th><th>We</th><th>Th</th><th>Fr</th><th>Sa</th>
+            </tr>
+          </thead>
+          <tbody class="calendar-body">
+            <!-- Calendar days will be populated here -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+  
+  <section class="testimonial-section">
+    <h2>What our customers are saying about <span class="highlight">RENT EASE</span></h2>
+  
+    <div class="testimonial-wrapper">
+      <div class="testimonial-carousel" id="testimonialCarousel">
+
+        <div class="testimonial-card">
+          <img src="assest/pic1.jpg" alt="User" class="testimonial-img">
+          <p>Kenneth Pasaje</p>
+          <div class="stars">★★★★★</div>
+          <p>Great service!</p>
+        </div>
+        
+
+        <div class="testimonial-card">
+          <img src="assest/pic2.jpg" alt="User" class="testimonial-img">
+          <p>Ja Morant</p>
+          <div class="stars">★★★★★</div>
+          <p>Highly recommend!</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="assest/pic3.jpg" alt="User" class="testimonial-img">
+          <p>Stephen Curry</p>
+          <div class="stars">★★★★★</div>
+          <p>Will rent again.</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="assest/pic4.jpg" alt="User" class="testimonial-img">
+          <p>LeBron James</p>
+          <div class="stars">★★★★★</div>
+          <p>Very reliable.</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="assest/pic5.jpg" alt="User" class="testimonial-img">
+          <p>Jaren Jackson Jr.</p>
+          <div class="stars">★★★★★</div>
+          <p>Fast and easy!</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="assest/pic6.jpg" alt="User" class="testimonial-img">
+          <p>Anthony Edwards</p>
+          <div class="stars">★★★★★</div>
+          <p>Clean cars!</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="assest/pic7.jpg" alt="User" class="testimonial-img">
+          <p>Luka Doncic</p>
+          <div class="stars">★★★★★</div>
+          <p>Affordable price!</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="assest/franz.jpg" alt="User" class="testimonial-img">
+          <p>Francis Resurreccion</p>
+          <div class="stars">★★★★★</div>
+          <p>Friendly staff.</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="assest/aning.jpg" alt="User" class="testimonial-img">
+          <p>Ana Ebo</p>
+          <div class="stars">★★★★★</div>
+          <p>Hassle-free!</p>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+<!--CARD-->
+<section class="benefits-certification-section">
+  <div class="benefit-card">
+    <h3>Why not rent a car from <span class="highlight1">RENT EASE</span>?</h3>
+    <ul>
+      <li>✔ Affordable rates</li>
+      <li>✔ Reliable vehicles</li>
+      <li>✔ Easy booking process</li>
+      <li>✔ Excellent customer support</li>
+    </ul>
+  </div>
+
+  <div class="certification-card">
+    <div class="certification-content">
+      <div class="cert-text">
+        <h3>We are <span class="highlight-bold">PHIGCEPS certified!</span></h3>
+        <p><br>Fully compliant and trusted by institutions.</p>
+      </div>
+      <div class="check-circle">
+        <span>✔</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-logo">
+      <a href="home.html">
+      <img src="assest/logo1.png" alt="Rent Ease Logo">
+    </a>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="book.html">Book a Car</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="req.html">Requirements</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>Email: rentease@gmail.com</p>
+      <p>Phone: +63 912 345 6789</p>
+      <p>Location: Davao City, Philippines</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 RENT EASE. All rights reserved.</p>
+  </div>
+</footer>
+
+
+  
+  
+<div id="loading-screen" style="display: none;">
+  <div class="loading-overlay">
+    <div class="spinner"></div>
+    <p>Loading, please wait...</p>
+  </div>
+</div>
+
+  
+<script src="script.js"></script>
+</body>
+</html>  

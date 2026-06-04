@@ -1,0 +1,321 @@
+/* RESET + BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(-45deg, #6BAED6, #217185, #08519C, #063068);
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+    color: white;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 50px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-bottom: 1px solid #ccc;
+    position: relative;
+    height: 80px;
+    color: black;
+}
+
+.logo {
+    position: absolute;
+    left: 100px;
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 120px;
+    width: auto;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    font-size: 16px;
+    transition: color 0.2s;
+}
+
+.nav-links li a:hover {
+    color: #007bff;
+}
+
+/* Booking Confirmation Section */
+.booking-confirmation {
+    background-color: #ffffff;
+    color: #000;
+    padding: 40px 30px;
+    margin: 40px auto;
+    max-width: 1000px;
+    border-radius: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.section-title {
+    font-size: 26px;
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+/* Layout split */
+.content-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/* Left Column (Image) */
+.image-column {
+    flex: 1 1 250px;
+    text-align: center;
+}
+
+.car-confirm-img {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.car-title {
+    font-weight: bold;
+}
+
+/* Right Column (Details) */
+.details-column {
+    flex: 2 1 600px;
+}
+
+.booking-details,
+.user-details,
+.services-selected,
+.qr-code-section {
+    margin-bottom: 20px;
+}
+
+.user-details p,
+.booking-details p {
+    margin: 5px 0;
+}
+
+.booking-status {
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+/* Services List */
+.services-selected ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.services-selected ul li {
+    margin: 5px 0;
+}
+
+/* QR Code */
+.qr-code-section {
+    text-align: left;
+    margin-top: 10px;
+}
+
+/* Total Price + Back Button */
+.bottom-row {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.total-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #000;
+    text-align: right;
+}
+
+.back-btn {
+    padding: 12px 30px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #004aad;
+    border-radius: 40px;
+    text-decoration: none;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.back-btn:hover {
+    background-color: #002e7d;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .content-row {
+        flex-direction: column;
+    }
+
+    .bottom-row {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .total-price {
+        text-align: center;
+    }
+}
+
+
+
+
+/* Footer */
+.footer {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    padding: 40px 20px 20px;
+    font-family: sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.footer-logo img {
+    width: 250px;
+}
+
+.footer-links,
+.footer-contact {
+    min-width: 200px;
+}
+
+.footer-links h4,
+.footer-contact h4 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #dcdcdc;
+}
+
+.footer-contact p {
+    margin: 5px 0;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 14px;
+    border-top: 1px solid rgba(0, 0, 0, 0.2);
+    margin-top: 20px;
+}
+
+/* For smaller screens */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .booking-confirmation {
+        padding: 20px;
+        margin: 20px;
+    }
+
+    .receipt h4 {
+        font-size: 18px;
+    }
+
+    .receipt p {
+        font-size: 14px;
+    }
+
+    .total-price {
+        font-size: 16px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .footer-logo img {
+        width: 200px;
+    }
+}
+
+/* Vehicle Image Styling */
+.vehicle-card img {
+    width: 230px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.vehicle-image-preview {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.car-confirm-img {
+    width: 230px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.car-title {
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+}

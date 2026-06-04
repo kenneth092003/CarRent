@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RENT EASE</title>
+  <link rel="stylesheet" href="req.css">
+</head>
+<body>
+
+<audio id="backgroundMusic" autoplay loop>
+  <source src="audio/montage.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<script>
+  window.onload = function() {
+    var audio = document.getElementById('backgroundMusic');
+    audio.play(); // Ensure it plays as soon as the page loads
+  };
+</script>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">
+    <a href="home.html">
+      <img src="assest/Untitled_design-removebg-preview.png" alt="Rent Ease Logo">
+    </a>
+  </div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="home.html">HOME</a></li>
+      <li><a href="book.html">BOOK A CAR</a></li>
+      <li><a href="aboutus.html">ABOUT US</a></li>
+      <li><a href="#">REQUIREMENTS</a></li>
+      <li><a href="contactus.html">CONTACT US</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<section class="requirements-section">
+  <div class="animated-background">
+    <div class="requirements-header">
+      <h2>REQUIREMENTS</h2>
+      <p>What Filipino and non-Filipino renters should prepare in renting at Car Rental Davao</p>
+    </div>
+
+    <div class="requirements-container">
+      <!-- Filipino Citizens -->
+      <div class="requirement-box">
+        <h3>For Filipino Citizens</h3>
+        <div class="icon-list">
+          <div class="icon-item">
+            <img src="assest/pas.png" alt="Passport Icon">
+            <p>Passport</p>
+          </div>
+          <div class="icon-item">
+            <img src="assest/lic.png" alt="Driver License Icon">
+            <p>Driver's License</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Foreign Nationals -->
+      <div class="requirement-box">
+        <h3>For Foreign Nationals</h3>
+        <div class="icon-list">
+          <div class="icon-item">
+            <img src="assest/pas.png" alt="Passport Icon">
+            <p>Passport</p>
+          </div>
+          <div class="icon-item">
+            <img src="assest/stamp-removebg-preview.png" alt="Visa Icon">
+            <p>Valid Visa<br>and Entry Stamp</p>
+          </div>
+          <div class="icon-item">
+            <img src="assest/lic.png" alt="Driver License Icon">
+            <p>Valid International<br>Driver’s License</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+    <a href="home.html">
+      <div class="footer-logo">
+        <img src="assest/Untitled_design-removebg-preview.png" alt="Rent Ease Logo">
+      </div>
+    </a>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="book.html">Book a Car</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="#">Requirements</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>Email: rentease@gmail.com</p>
+      <p>Phone: +63 912 345 6789</p>
+      <p>Location: Davao City, Philippines</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 RENT EASE. All rights reserved.</p>
+  </div>
+</footer>
+  
+  
+    
+    
+  <script src="script.js"></script>
+  </body>
+  </html>

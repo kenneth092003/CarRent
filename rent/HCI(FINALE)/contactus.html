@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RENT EASE</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<!-- Audio Player with Auto-play and Loop -->
+<audio id="backgroundMusic" autoplay loop>
+  <source src="audio/montage.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<script>
+  window.onload = function() {
+    var audio = document.getElementById('backgroundMusic');
+    audio.play(); // Ensure it plays as soon as the page loads
+  };
+</script>
+
+
+
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">
+      <a href="home.html">
+        <img src="assest/Untitled_design-removebg-preview.png" alt="Rent Ease Logo">
+      </a>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="home.html">HOME</a></li>
+        <li><a href="book.html">BOOK A CAR</a></li>
+        <li><a href="aboutus.html">ABOUT US</a></li>
+        <li><a href="req.html">REQUIREMENTS</a></li>
+        <li><a href="#">CONTACT US</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+
+<!-- CONTACT US SECTION -->
+<section class="contact-section">
+  <div class="contact-container">
+    <div class="contact-header">
+      <h2>Get in Touch with <span>RentEase</span></h2>
+      <p>We’re here to help you find the perfect ride. Reach out to us with any inquiries or concerns.</p>
+    </div>
+
+    <div class="contact-content">
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="tel" placeholder="Your Phone Number" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+
+      <div class="contact-details">
+        <h3>Contact Information</h3>
+        <p><strong>Email:</strong> rentease@gmail.com</p>
+        <p><strong>Phone:</strong> +63 912 345 6789</p>
+        <p><strong>Location:</strong> Davao City, Philippines</p>
+        <img src="assest/mapa.jfif" alt="Car Image" class="contact-image">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <a href="home.html">
+        <img src="assest/logo1.png" alt="Rent Ease Logo">
+      </a>
+      </div>
+  
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="book.html">Book a Car</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="req.html">Requirements</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+  
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>Email: rentease@gmail.com</p>
+        <p>Phone: +63 912 345 6789</p>
+        <p>Location: Davao City, Philippines</p>
+      </div>
+    </div>
+  
+    <div class="footer-bottom">
+      <p>&copy; 2025 RENT EASE. All rights reserved.</p>
+    </div>
+  </footer>
+  
+  
+    
+    
+  <script src="script.js"></script>
+  </body>
+  </html>

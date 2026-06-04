@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RENT EASE</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+  <audio id="backgroundMusic">
+  <source src="audio/2.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<script>
+  window.onload = function() {
+    const audio = document.getElementById('backgroundMusic');
+    
+    // Remove loop and autoplay, play manually
+    audio.play().catch((error) => {
+      console.log('Autoplay failed:', error);
+    });
+  };
+</script>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">
+    <a href="home.html">
+      <img src="assest/Untitled_design-removebg-preview.png" alt="Rent Ease Logo">
+    </a>
+  </div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="home.html">HOME</a></li>
+      <li><a href="book.html">BOOK A CAR</a></li>
+      <li><a href="">ABOUT US</a></li>
+      <li><a href="#">REQUIREMENTS</a></li>
+      <li><a href="#">CONTACT US</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- VEHICLE SECTION -->
+<section class="vehicle-list">
+  <h2 class="section-title">AVAILABLE VEHICLE CLASSES</h2>
+
+  <!-- Hyundai Accent -->
+  <div class="vehicle-container">
+    <div class="vehicle-card">
+      <img src="assest/Hyundai Accent.jpg" alt="Hyundai Accent">
+      <div class="vehicle-info">
+        <h3>Hyundai Accent</h3>
+        <ul class="features">
+          <li>⛽ Petrol / Unleaded Fuel 🪑 Cloth Seats</li>
+          <li>🎧 Bluetooth Stereo</li>
+          <li>⚙️ Automatic Transmission 🚪 4-doors</li>
+          <li>🚗 Power Steering ❄️ Airconditioning</li>
+        </ul>
+      </div>
+      <div class="vehicle-price">
+        <h4>₱1,900.00 <span>/ day</span></h4>
+        <p>₱1,900.00 total for 1 Day</p>
+        <p class="note">Excl. taxes & insurance(s)</p>
+        <a href="book2.html" class="rent-btn" onclick="storeVehicle('Hyundai Accent', '₱1,900.00', 'assest/Hyundai Accent.jpg')">Rent this Vehicle</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mitsubishi Mirage -->
+  <div class="vehicle-container">
+    <div class="vehicle-card">
+      <img src="assest/mirage.jpg" alt="Mitsubishi Mirage">
+      <div class="vehicle-info">
+        <h3>Mitsubishi Mirage</h3>
+        <ul class="features">
+          <li>⛽ Petrol / Unleaded Fuel 🪑 Cloth Seats</li>
+          <li>🎧 Bluetooth Stereo</li>
+          <li>⚙️ Automatic Transmission 🚪 4-doors</li>
+          <li>🚗 Power Steering ❄️ Airconditioning</li>
+        </ul>
+      </div>
+      <div class="vehicle-price">
+        <h4>₱1,800.00 <span>/ day</span></h4>
+        <p>₱1,800.00 total for 1 Day</p>
+        <p class="note">Excl. taxes & insurance(s)</p>
+        <a href="book2.html" class="rent-btn" onclick="storeVehicle('Mitsubishi Mirage', '₱1,800.00', 'assest/mirage.jpg')">Rent this Vehicle</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toyota Wigo -->
+  <div class="vehicle-container">
+    <div class="vehicle-card">
+      <img src="assest/wigo.jpg" alt="Toyota Wigo">
+      <div class="vehicle-info">
+        <h3>Toyota Wigo</h3>
+        <ul class="features">
+          <li>⛽ Petrol / Unleaded Fuel 🪑 Cloth Seats</li>
+          <li>🎧 Bluetooth Stereo</li>
+          <li>⚙️ Automatic Transmission 🚪 4-doors</li>
+          <li>🚗 Power Steering ❄️ Airconditioning</li>
+        </ul>
+      </div>
+      <div class="vehicle-price">
+        <h4>₱1,800.00 <span>/ day</span></h4>
+        <p>₱1,800.00 total for 1 Day</p>
+        <p class="note">Excl. taxes & insurance(s)</p>
+        <a href="book2.html" class="rent-btn" onclick="storeVehicle('Toyota Wigo', '₱1,800.00', 'assest/wigo.jpg')">Rent this Vehicle</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Nissan Almera -->
+  <div class="vehicle-container">
+    <div class="vehicle-card">
+      <img src="assest/Nissan Almera.jpg" alt="Nissan Almera">
+      <div class="vehicle-info">
+        <h3>Nissan Almera N Sport - Sporty</h3>
+        <ul class="features">
+          <li>⛽ Petrol / Unleaded Fuel 🪑 Cloth Seats</li>
+          <li>🎧 Bluetooth Stereo</li>
+          <li>⚙️ Automatic Transmission 🚪 4-doors</li>
+          <li>🚗 Power Steering ❄️ Airconditioning</li>
+        </ul>
+      </div>
+      <div class="vehicle-price">
+        <h4>₱2,500.00 <span>/ day</span></h4>
+        <p>₱2,500.00 total for 1 Day</p>
+        <p class="note">Excl. taxes & insurance(s)</p>
+        <a href="book2.html" class="rent-btn" onclick="storeVehicle('Nissan Almera', '₱2,500.00', 'assest/Nissan Almera.jpg')">Rent this Vehicle</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toyota Vios -->
+  <div class="vehicle-container">
+    <div class="vehicle-card">
+      <img src="assest/Untitled design.jpg" alt="Toyota Vios">
+      <div class="vehicle-info">
+        <h3>Toyota Vios</h3>
+        <ul class="features">
+          <li>⛽ Petrol / Unleaded Fuel 🪑 Cloth Seats</li>
+          <li>🎧 Bluetooth Stereo</li>
+          <li>⚙️ Automatic Transmission 🚪 4-doors</li>
+          <li>🚗 Power Steering ❄️ Airconditioning</li>
+        </ul>
+      </div>
+      <div class="vehicle-price">
+        <h4>₱2,000.00 <span>/ day</span></h4>
+        <p>₱2,000.00 total for 1 Day</p>
+        <p class="note">Excl. taxes & insurance(s)</p>
+        <a href="book2.html" class="rent-btn" onclick="storeVehicle('Toyota Vios', '₱2,000.00', 'assest/Untitled design.jpg')">Rent this Vehicle</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Suzuki Jimny -->
+  <div class="vehicle-container">
+    <div class="vehicle-card">
+      <img src="assest/jimny.jpg" alt="Suzuki Jimny">
+      <div class="vehicle-info">
+        <h3>Suzuki Jimny</h3>
+        <ul class="features">
+          <li>⛽ Petrol / Unleaded Fuel 🪑 Cloth Seats</li>
+          <li>🎧 Bluetooth Stereo</li>
+          <li>⚙️ Automatic Transmission 🚪 4-doors</li>
+          <li>🚗 Power Steering ❄️ Airconditioning</li>
+        </ul>
+      </div>
+      <div class="vehicle-price">
+        <h4>₱2,100.00 <span>/ day</span></h4>
+        <p>₱2,100.00 total for 1 Day</p>
+        <p class="note">Excl. taxes & insurance(s)</p>
+        <a href="book2.html" class="rent-btn" onclick="storeVehicle('Suzuki Jimny', '₱2,100.00', 'assest/jimny.jpg')">Rent this Vehicle</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ford Ecosport -->
+  <div class="vehicle-container">
+    <div class="vehicle-card">
+      <img src="assest/ecosport.jpg" alt="Ford Ecosport">
+      <div class="vehicle-info">
+        <h3>Ford Ecosport</h3>
+        <ul class="features">
+          <li>⛽ Petrol / Unleaded Fuel 🪑 Cloth Seats</li>
+          <li>🎧 Bluetooth Stereo</li>
+          <li>⚙️ Automatic Transmission 🚪 4-doors</li>
+          <li>🚗 Power Steering ❄️ Airconditioning</li>
+        </ul>
+      </div>
+      <div class="vehicle-price">
+        <h4>₱2,100.00 <span>/ day</span></h4>
+        <p>₱2,100.00 total for 1 Day</p>
+        <p class="note">Excl. taxes & insurance(s)</p>
+        <a href="book2.html" class="rent-btn" onclick="storeVehicle('Ford Ecosport', '₱2,100.00', 'assest/ecosport.jpg')">Rent this Vehicle</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ford Everest -->
+  <div class="vehicle-container">
+    <div class="vehicle-card">
+      <img src="assest/everest.jpg" alt="Ford Everest">
+      <div class="vehicle-info">
+        <h3>Ford Everest</h3>
+        <ul class="features">
+          <li>⛽ Petrol / Unleaded Fuel 🪑 Cloth Seats</li>
+          <li>🎧 Bluetooth Stereo</li>
+          <li>⚙️ Automatic Transmission 🚪 4-doors</li>
+          <li>🚗 Power Steering ❄️ Airconditioning</li>
+        </ul>
+      </div>
+      <div class="vehicle-price">
+        <h4>₱3,500.00 <span>/ day</span></h4>
+        <p>₱3,500.00 total for 1 Day</p>
+        <p class="note">Excl. taxes & insurance(s)</p>
+        <a href="book2.html" class="rent-btn" onclick="storeVehicle('Ford Everest', '₱3,500.00', 'assest/everest.jpg')">Rent this Vehicle</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ford Raptor -->
+  <div class="vehicle-container">
+    <div class="vehicle-card">
+      <img src="assest/ford.jpg" alt="Ford Raptor">
+      <div class="vehicle-info">
+        <h3>Ford Raptor</h3>
+        <ul class="features">
+          <li>⛽ Petrol / Unleaded Fuel 🪑 Cloth Seats</li>
+          <li>🎧 Bluetooth Stereo</li>
+          <li>⚙️ Automatic Transmission 🚪 4-doors</li>
+          <li>🚗 Power Steering ❄️ Airconditioning</li>
+        </ul>
+      </div>
+      <div class="vehicle-price">
+        <h4>₱2,100.00 <span>/ day</span></h4>
+        <p>₱2,100.00 total for 1 Day</p>
+        <p class="note">Excl. taxes & insurance(s)</p>
+        <a href="book2.html" class="rent-btn" onclick="storeVehicle('Ford Raptor', '₱2,100.00', 'assest/ford.jpg')">Rent this Vehicle</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+    <a href="home.html">
+      <div class="footer-logo">
+        <img src="assest/Untitled_design-removebg-preview.png" alt="Rent Ease Logo">
+      </div>
+    </a>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="#">Book a Car</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Requirements</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>Email: rentease@gmail.com</p>
+      <p>Phone: +63 912 345 6789</p>
+      <p>Location: Davao City, Philippines</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 RENT EASE. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- JavaScript to Store Selected Vehicle -->
+<script>
+  function storeVehicle(vehicleName, vehiclePrice, imagePath) {
+    localStorage.setItem("selectedVehicle", vehicleName);
+    localStorage.setItem("vehiclePrice", vehiclePrice);
+    localStorage.setItem("vehicleImage", imagePath);
+  }
+</script>
+
+
+</body>
+</html>
